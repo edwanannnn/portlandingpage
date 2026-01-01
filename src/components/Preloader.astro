@@ -1,0 +1,45 @@
+---
+// Simplified preloader without counter animation
+---
+
+<div
+    class="preloader fixed inset-0 bg-pure-white z-[100] flex flex-col justify-between p-8"
+>
+    <div class="flex justify-between font-mono text-xs uppercase">
+        <span>Architype Const.</span>
+        <span>Est. 2024</span>
+    </div>
+    <div class="w-full h-[1px] bg-gray-200">
+        <div class="loading-bar w-0 h-full bg-black"></div>
+    </div>
+</div>
+
+<script>
+    import gsap from "gsap";
+
+    // Only run preloader on initial page load, not on View Transitions
+    if (!document.documentElement.dataset.preloaderShown) {
+        document.documentElement.dataset.preloaderShown = "true";
+
+        const tlLoader = gsap.timeline();
+
+        tlLoader
+            .to(".loading-bar", {
+                width: "100%",
+                duration: 1.5,
+                ease: "expo.out",
+            })
+            .to(".preloader", {
+                yPercent: -100,
+                duration: 1,
+                ease: "power4.inOut",
+                delay: 0.2,
+            });
+    } else {
+        // Hide immediately on subsequent navigation
+        const preloader = document.querySelector(".preloader");
+        if (preloader) {
+            (preloader as HTMLElement).style.display = "none";
+        }
+    }
+</script>

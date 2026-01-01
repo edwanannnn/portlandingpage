@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "THE CONCRETE HOUSE",
+    "location": "West Surabaya",
+    "year": "2025",
+    "size": "450 m²",
+    "category": "residential",
+    "status": "COMPLETED",
+    "description": "A brutalist exploration of raw concrete and tropical light. Designed for a young family who values privacy and seamless indoor-outdoor living. The house features exposed concrete walls, floor-to-ceiling windows, and a floating staircase that serves as the sculptural centerpiece.",
+    "images": {
+      "main": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200",
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=800",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "title": "OFFICE 88 TOWER",
+    "location": "Central Jakarta",
+    "year": "2024",
+    "size": "1200 m²",
+    "category": "commercial",
+    "status": "HANDOVER",
+    "description": "Modern office interior fit-out focusing on productivity and employee wellbeing. Features acoustic paneling and ergonomic layouts. The design incorporates biophilic elements with living walls and natural lighting throughout the workspace.",
+    "images": {
+      "main": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=1200",
+        "https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=800",
+        "https://images.unsplash.com/photo-1504384308090-c54be3855833?q=80&w=800"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "title": "VILLA ULUWATU",
+    "location": "Uluwatu, Bali",
+    "year": "2025",
+    "size": "850 m²",
+    "category": "residential",
+    "status": "ON PROGRESS",
+    "description": "Luxury cliffside villa with infinity pool engineering. Challenges included extreme slope stabilization and salt-resistant material selection. The villa cascades down the cliff face in three distinct levels, each offering panoramic ocean views.",
+    "images": {
+      "main": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?q=80&w=1200",
+        "https://images.unsplash.com/photo-1580587771525-78b9dba3b91d?q=80&w=800",
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=800"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "title": "KAYU AROMIS RESTO",
+    "location": "Dago, Bandung",
+    "year": "2023",
+    "size": "300 m²",
+    "category": "commercial",
+    "status": "COMPLETED",
+    "description": "Bamboo and sustainable timber construction. A dining experience that feels one with the surrounding pine forest. The structure uses minimal concrete foundations and relies on traditional joinery techniques for the wooden framework.",
+    "images": {
+      "main": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1587384668102-df4923e32644?q=80&w=1200",
+        "https://images.unsplash.com/photo-1615529182904-14819c35db37?q=80&w=800",
+        "https://images.unsplash.com/photo-1617103996702-96ff29b1c467?q=80&w=800"
+      ]
+    }
+  }
+]
